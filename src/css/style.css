@@ -586,45 +586,18 @@ textarea:focus-visible {
 }
 
 .footer-container {
-    display: grid;
+    /*display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr);
     align-items: center;
-    gap: clamp(40px, 7vw, 85px);
+    gap: clamp(40px, 7vw, 85px);*/
     padding-top: 75px;
     padding-bottom: 75px;
-}
-
-.footer-form-container {
-    min-width: 0;
-    padding: 25px;
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    background: var(--surface);
-}
-
-.footer-container {
-    display: grid;
-    grid-template-columns: 1fr 1.2fr;
-    grid-template-areas:
-        "title title"
-        "info form";
-    gap: 35px 60px;
-    align-items: start;
-    padding-bottom: 50px;
 }
 
 .footer-container>.title {
     grid-area: title;
     margin: 0;
-}
-
-.footer-form-container .eyebrow {
-    margin-bottom: 9px;
-}
-
-.footer-form-container h3 {
-    margin: 0 0 8px;
-    font-size: 1.3rem;
+    padding-bottom: 50px;
 }
 
 .form-description {
@@ -694,9 +667,13 @@ textarea:focus-visible {
 
 /* Informação e redes sociais */
 
+.footer-info {
+    text-align: center;
+}
+
 .footer-info h2 {
-    max-width: 500px;
-    margin: 0 0 18px;
+    /*max-width: 500px;
+    margin: 0 0 18px;*/
     font-size: clamp(1.8rem, 3vw, 2.7rem);
     line-height: 1.25;
     letter-spacing: -1px;
@@ -707,16 +684,14 @@ textarea:focus-visible {
 }
 
 .footer-description {
-    max-width: 480px;
-    margin: 0;
+    /*max-width: 480px;*/
+    padding: 0px 300px;
     color: var(--muted);
     font-size: 0.91rem;
     line-height: 1.85;
 }
 
 .footer-socials {
-    display: flex;
-    flex-wrap: wrap;
     align-items: center;
     gap: 12px;
     margin-top: 27px;
@@ -993,18 +968,16 @@ textarea:focus-visible {
         padding-bottom: 55px;
     }
 
-    .footer-form-container {
-        width: 100%;
-        max-width: 600px;
-        padding: 22px;
-    }
-
     .footer-info {
         max-width: 600px;
     }
 
     .footer-bottom-inner {
         min-height: 70px;
+    }
+
+    .footer-description {
+        padding: 0px 50px;
     }
 }
 
@@ -1042,10 +1015,6 @@ textarea:focus-visible {
 
     .skill-card {
         padding: 21px 18px;
-    }
-
-    .footer-form-container {
-        padding: 19px 15px;
     }
 
     .footer-socials {
